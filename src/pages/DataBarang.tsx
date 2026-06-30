@@ -722,7 +722,7 @@ function SupplierModal({
             {isSaving && <Loader2 className="w-3.5 h-3.5 animate-spin" />}
             Simpan
           </button>
-        </div>
+        </div >
       </div>
     </div>, document.body);
 }
