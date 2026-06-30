@@ -291,7 +291,7 @@ export default function DataBarang() {
               <option value="">Semua Kategori</option>
               {allCategories.map(k => <option key={k as string} value={k as string}>{k as string}</option>)}
             </select>
-          </div>
+          </div >
         </div>
 
         {isAdmin && <div className="flex items-center gap-1.5 w-full lg:w-auto justify-end flex-wrap sm:flex-nowrap">
